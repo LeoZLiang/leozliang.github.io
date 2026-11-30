@@ -1,0 +1,57 @@
+name: Deploy portfolio and Hexo blog
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@v5
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: blog/package-lock.json
+      - name: Build Hexo blog
+        working-directory: blog
+        run: |
+          npm ci
+          npm run build
+          test -s public/index.html
+      - name: Assemble the website
+        run: |
+          publish_dir="$RUNNER_TEMP/site"
+          mkdir -p "$publish_dir"
+          git archive HEAD -- . ':(exclude)blog' ':(exclude).github' | tar -xf - -C "$publish_dir"
+          cp -a blog/public "$publish_dir/myblog"
+          test -s "$publish_dir/index.html"
+          test -s "$publish_dir/myblog/index.html"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

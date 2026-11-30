@@ -1,0 +1,7 @@
+favicon: /img/favicon.ico
+aside:
+  card_author:
+    button:
+      link: https://github.com/LeoZLiang
+menu:
+  返回个人主页: https://leozliang.github.io/

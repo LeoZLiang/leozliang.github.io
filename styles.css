@@ -1507,38 +1507,38 @@ section[id] { scroll-margin-top: 104px; }
 .project-type, .project-dark .project-type { margin: 0 0 12px; color: var(--muted); font-family: inherit; font-size: 13px !important; line-height: 1.6; letter-spacing: .035em; font-weight: 600; }
 .project-dark .project-copy > .project-type { color: var(--muted); }
 .project-copy h3 { margin: 0 0 14px; font-size: clamp(28px, 3.1vw, 44px); line-height: 1.3; font-weight: 650; letter-spacing: .02em; overflow-wrap: anywhere; }
-.project-copy > p:not(.project-type), .project-dark .project-copy > p:not(.project-type) { max-width: 850px; color: var(--muted); font-size: 18px; line-height: 1.85; }
+.project-copy > p:not(.project-type), .project-dark .project-copy > p:not(.project-type) { max-width: 850px; color: var(--ink); font-size: 20px; line-height: 1.8; }
 .project-copy ul { gap: 8px; margin-top: 24px; padding-right: 25px; }
 .project-copy li, .project-dark .project-copy li { font-family: inherit; font-size: 14px; line-height: 1.5; border-color: var(--line); border-radius: 3px; }
 .project:hover { box-shadow: 0 10px 30px rgba(23, 34, 53, .08); }
 .project-arrow { font-size: 24px; right: 24px; bottom: 24px; }
 .project-archive { margin-top: 12px; }
-.archive-label span { font-size: 13px; }
-.project-archive button { padding: 22px 0; }
+.archive-label { display: block; margin: 0; color: var(--ink); font-size: 22px; font-weight: 600; letter-spacing: normal; }
+.project-archive button { grid-template-columns: 1fr 1.5fr 40px; padding: 22px 0; }
 .project-archive button b { font-size: 24px; font-weight: 600; }
-.project-archive button > span { font-size: 16px; }
+.project-archive button > span { color: var(--ink); font-size: 18px; }
 .project-archive i { font-size: 13px; }
 .about-section { grid-template-columns: minmax(220px, .65fr) minmax(0, 1.35fr); gap: 60px; }
 .about-content > p { font-size: 18px; line-height: 1.95; }
 .about-content .about-lead { font-size: clamp(21px, 2.2vw, 30px); line-height: 1.8; font-weight: 500; letter-spacing: normal; }
 .metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 40px; gap: 18px; }
 .metrics strong { font-size: clamp(34px, 4vw, 56px); line-height: 1.2; font-weight: 600; letter-spacing: normal; }
-.metrics span { font-family: inherit; font-size: 14px; letter-spacing: normal; }
+.metrics span { color: var(--ink); font-family: inherit; font-size: 16px; letter-spacing: normal; }
 .metrics sup { font-size: 18px; color: var(--muted); }
-.toolkit > p { font-family: inherit; font-size: 14px; letter-spacing: .04em; }
-.toolkit span { font-size: 15px; padding: 8px 12px; }
-.timeline time { font-size: 15px; line-height: 1.7; }
+.toolkit > p { color: var(--ink); font-family: inherit; font-size: 19px; font-weight: 600; letter-spacing: normal; }
+.toolkit span { font-size: 16px; padding: 8px 12px; }
+.timeline time { color: var(--ink); font-family: inherit; font-size: 17px; line-height: 1.7; }
 .timeline article > span { font-size: 13px; letter-spacing: .04em; }
 .timeline h3 { font-size: clamp(23px, 2.5vw, 32px); line-height: 1.5; font-weight: 600; letter-spacing: normal; }
-.timeline p { font-size: 18px; line-height: 1.85; }
-.honor-strip > span { font-size: 14px; }
+.timeline p { color: var(--ink); font-size: 19px; line-height: 1.8; }
+.honor-strip > span { font-family: inherit; font-size: 18px; font-weight: 600; letter-spacing: normal; }
 .honor-strip b { font-size: 18px; font-weight: 600; }
 .contact-section { min-height: 0; padding-top: 90px; background: var(--panel); color: var(--ink); }
 .contact-section > p { margin-top: 30px; font-size: 18px; font-weight: 400; }
 .contact-actions { margin-top: 45px; }
-.contact-link { font-size: clamp(16px, 2vw, 23px); font-weight: 600; border-color: var(--line); letter-spacing: normal; }
+.contact-link { font-size: clamp(18px, 2vw, 25px); font-weight: 600; border-color: var(--line); letter-spacing: normal; }
 .contact-link:last-child { border-color: var(--line); }
-.contact-section footer { margin-top: 80px; border-color: var(--line); font-family: inherit; font-size: 13px; letter-spacing: .02em; }
+.contact-section footer { margin-top: 65px; border-color: var(--line); font-family: inherit; font-size: 16px; letter-spacing: normal; }
 .project-dialog { background: var(--paper); color: var(--ink); border-color: var(--line); box-shadow: 0 20px 80px #0004; border-radius: 8px; }
 .dialog-close { color: var(--ink); border-color: var(--line); font-size: 28px; }
 .dialog-index, .dialog-layout > div:first-child > p { color: var(--muted); font-family: inherit; font-size: 14px; letter-spacing: .04em; }
@@ -1577,17 +1577,18 @@ section[id] { scroll-margin-top: 104px; }
   .project-copy { padding: 25px; }
   .project-copy h3 { font-size: 30px; }
   .project-pair { grid-template-columns: 1fr; }
-  .project-copy > p:not(.project-type) { font-size: 17px; }
-  .project-archive button > span { font-size: 15px; }
+  .project-copy > p:not(.project-type) { font-size: 18px; }
+  .project-archive button { grid-template-columns: 1fr 28px; }
+  .project-archive button > span { font-size: 17px; }
   .about-content .about-lead { font-size: 23px; }
   .metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 30px; }
   .metrics strong { font-size: 34px; }
-  .metrics span { font-size: 13px; }
+  .metrics span { font-size: 15px; }
   .timeline h3 { font-size: 24px; }
-  .timeline time { grid-column: 2; font-size: 14px; }
-  .timeline p { font-size: 17px; }
+  .timeline time { grid-column: 2; font-size: 16px; }
+  .timeline p { font-size: 18px; }
   .contact-section { padding: 60px 22px 25px; }
-  .contact-link { font-size: 16px; }
+  .contact-link { font-size: 18px; }
   .contact-section footer { flex-wrap: wrap; gap: 16px; }
   .dialog-layout { grid-template-columns: 1fr; gap: 24px; }
   .dialog-summary { font-size: 20px; }
@@ -1624,7 +1625,7 @@ section[id] { scroll-margin-top: 104px; }
 .hero-status { top: 119px; background: #101c2d80; color: #becde2; font-size: 13px; font-weight: 500; }
 .hero .status-dot { width: 5px; height: 5px; opacity: .7; box-shadow: 0 0 12px #b9d4f433; }
 .hero-title-wrap { align-self: center; max-width: 920px; width: 76%; margin-top: 0; }
-.hero .eyebrow { color: #afbdd3; font-size: 15px; font-weight: 400; letter-spacing: .08em; margin-bottom: 8px; }
+.hero .eyebrow { color: var(--ink); font-size: clamp(18px, 2vw, 25px); font-weight: 600; letter-spacing: normal; margin-bottom: 12px; text-wrap: balance; }
 .hero h1 { position: relative; display: block; width: 100%; height: clamp(200px, 23vw, 320px); margin: 0 0 6px -20px; font-size: clamp(100px, 16vw, 230px); line-height: 1.3; letter-spacing: .12em; font-weight: 600; }
 .title-fallback { position: absolute; left: 24px; top: 10px; }
 #stardustTitle { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
@@ -1640,7 +1641,7 @@ section[id] { scroll-margin-top: 104px; }
 .hero .portrait-index { background: #d0dff0; color: #172235; font-size: 10px; }
 .hero .portrait-wrap figcaption { color: #a7b9d1; font-size: 11px; }
 .hero-kicker { color: #b2cbe8; font-weight: 500; }
-.hero-copy { color: #e0e8f5; font-size: clamp(20px, 1.9vw, 27px); line-height: 1.85; font-weight: 400; }
+.hero-copy { color: #e0e8f5; font-size: clamp(20px, 1.9vw, 27px); line-height: 1.85; font-weight: 400; text-wrap: balance; }
 .hero .button-primary { background: #d0dff0; color: #172235; border-color: #d0dff0; }
 .hero .button-ghost { color: #bdd0e8; border-color: #a9c5e233; }
 .space-label { position: absolute; z-index: 2; display: inline-flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid #9fbce41c; border-radius: 3px; color: #8aa5c6; background: #0b152740; font: 11px/1.5 ui-monospace, Consolas, monospace; letter-spacing: .1em; pointer-events: none; animation: label-float 14s ease-in-out infinite alternate; }
@@ -1659,7 +1660,7 @@ section[id] { scroll-margin-top: 104px; }
   .hero { min-height: 0; grid-template-rows: auto auto; padding: 145px 22px 82px; gap: 38px; background-position: center, 78% bottom; }
   .hero-title-wrap { width: 100%; margin: 0; }
   .hero-status { top: 94px; right: 22px; }
-  .hero .eyebrow { font-size: 13px; letter-spacing: .02em; margin-bottom: 12px; }
+  .hero .eyebrow { font-size: 18px; line-height: 1.65; }
   .hero h1 { height: 170px; margin: 0; font-size: 88px; letter-spacing: .08em; }
   .title-controls { align-items: flex-start; gap: 10px; }
   .stardust-hint { font-size: 12px; line-height: 1.9; max-width: 160px; }
